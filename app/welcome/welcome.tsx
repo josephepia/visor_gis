@@ -1,11 +1,19 @@
+import MapFeature from "~/features/map";
 import logoDark from "./logo-dark.svg";
 import logoLight from "./logo-light.svg";
 
 export function Welcome() {
   return (
-    <main className="flex items-center justify-center pt-16 pb-4">
+    <>
+     <div className="min-h-screen bg-base-200 p-6">
+      <MapFeature />
+    </div>
+
+        <main className="flex items-center justify-center pt-16 pb-4">
+
       <div className="flex-1 flex flex-col items-center gap-16 min-h-0">
         <header className="flex flex-col items-center gap-9">
+                   
           <div className="w-[500px] max-w-[100vw] p-4">
             <img
               src={logoLight}
@@ -41,8 +49,14 @@ export function Welcome() {
             </ul>
           </nav>
         </div>
+        <button className="btn">
+          daisyUI Button
+        </button>
+        
       </div>
     </main>
+    </>
+
   );
 }
 
